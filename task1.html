@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>webpage</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <style>
+        img.slide {
+            height: 600px;
+            width: 300px;
+        }
+        
+    </style>
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-warning">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#" style="color: white; font-size: 40px;">Tasty Foods</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#" style="color: black;">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" style="color: black;">Order</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false" style="color: black;">
+                            Deals
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Biriyani</a></li>
+                            <li><a class="dropdown-item" href="#">Mandi</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#" >Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" tabindex="-1" aria-disabled="true"  style="color: black;"  >Location</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button type="button" class="btn btn-success">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- carousel -->
+
+
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/c.jpg" class=" slide d-block w-100" alt="..." width="150">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 style="font-size: 20px;" >Non-veg Items</h5>
+                    <p style="font-size: 10px;">food that includes meat (red meat, poultry, fish, seafood) and sometimes eggs</p>
+                </div>
+                
+            </div>
+            <div class="carousel-item">
+                <img src="images/veg1.jpg" class=" slide d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 style="font-size: 20px;">vegetarian</h5>
+                    <p style="font-size: 10px; ">the edible parts of a plant, including leaves, stems,often as a savory
+                        component of a meal</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/fastfood.jpg" class=" slide d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 align="text-center" style="font-size: 20px; "><em>Fast Foods</em></h5>
+                    <p style="font-size: 10px; ;">The edible parts of a plant, including used for food, often as a savory component of a meal</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div><br>
+    <!-- order -->
+
+    <h2 class="text-center" style="color: orange;">Order Now!</h2><br>
+
+    <div class="container">
+        <div class="row  g-1"  >
+            <div class="col-4">
+                <div class="card" style="width: 20rem;">
+                    <img src="images/sadhya1.jpg" class="card-img-top" alt="..." style="height: 200px;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="text-align: center;">SADHYA</h5>
+                        <p class="card-text" style="text-align: center;">₹150</p>
+                        <div align="center">
+                            <a href="#" class="btn btn-primary">Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-4">
+                <div class="card" style="width: 20rem;">
+                    <img src="images/mandi1.jpg" class="card-img-top" alt="..." style="height: 200px;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="text-align: center;">MANDI</h5>
+                        <p class="card-text" style="text-align: center;">₹310</p>
+                        <div align="center"><a href="#" class="btn btn-primary">order</a></div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="col-4">
+                <div class="card" style="width: 20rem;">
+                    <img src="images/pizza.jpg" class="card-img-top" alt="..."  style="height: 200px;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="text-align: center;">PIZZA</h5>
+                        <p class="card-text" style="text-align: center;">₹280</p>
+                        <div align="center"><a href="#" class="btn btn-primary">order</a></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div><br><br><br>
+
+        <div class="row  g-1"  >
+            <div class="col-4">
+                <div class="card" style="width: 20rem;">
+                    <img src="images/dosa.jpg" class="card-img-top" alt="..." style="height: 200px;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="text-align: center;">MASALA DOSA</h5>
+                        <p class="card-text" style="text-align: center;">₹120</p>
+                        <div align="center">
+                            <a href="#" class="btn btn-primary">Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-4">
+                <div class="card" style="width: 20rem;">
+                    <img src="images/shawaya.jpg" class="card-img-top" alt="..." style="height: 200px;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="text-align: center;">SHAWAYA</h5>
+                        <p class="card-text" style="text-align: center;">₹400</p>
+                        <div align="center"><a href="#" class="btn btn-primary">order</a></div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="col-4">
+                <div class="card" style="width: 20rem;">
+                    <img src="images/burger.jpg" class="card-img-top" alt="..."  style="height: 200px;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="text-align: center;">BURGER</h5>
+                        <p class="card-text" style="text-align: center;">₹170</p>
+                        <div align="center"><a href="#" class="btn btn-primary">order</a></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+     
+
+    </div><br><br><br>
+    <!-- footer -->
+
+
+    <div class="container" style="background-color: rgb(230, 170, 57);">
+        
+        <div class="row">
+            <div class="col-6">
+                 <h1 align="center">Location</h1><br><br>
+            <h2 align="left" style="color: white; text-indent: 10px;">Tasty Foods Restaurant</h2>
+            <h3 style="text-indent: 10px;"> Kozhikode</h3>
+            <h3 style="text-indent: 10px;"> Kerala</h3>
+            <h6 style="color: rgb(49, 48, 48); font-weight: normal; text-indent: 10px;">tel:012345</h6>
+            <h6 style="color: rgb(49, 48, 48); font-weight: normal; text-indent: 10px;">Email: tasty@email.com</h6>
+            <h6 style="color: rgb(49, 48, 48); font-weight: normal; text-indent: 10px;"> website:www.tasty.com</h6>
+            </div>
+            <div class="col-6">
+                 <iframe  style="margin-top: auto;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12196.394600945225!2d75.83840179506657!3d11.239907363847468!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba65bbe359ced81%3A0xc17c381f72b87e02!2sHiLITE%20Mall!5e0!3m2!1sen!2sin!4v1761291143187!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>    
+            </div>
+
+        </div>
+
+    </div>
+
+    
+
+
+</body>
+
+</html>
